@@ -26,7 +26,7 @@ Puedes ver una demostración en video de cómo funciona la aplicación en [este 
 
 ## 🎥 Prueba la Aplicación
 
-Puedes probar la aplicación en vivo visitando [este enlace en Vercel](https://tuenlace.vercel.app).
+Puedes probar la aplicación en vivo visitando [este enlace en Vercel](https://quiosco-next-swart.vercel.app/order/cafe).
 
 ## 📝 Funcionalidades Principales
 
@@ -53,7 +53,7 @@ src/
 1. Clona el repositorio:
 
 ```bash
-git clone https://github.com/RodrigoLoboDev/REST_API_FRONTEND-PRODUCTS
+git clone https://github.com/RodrigoLoboDev/Quiosco-Next
 ```
 2. Instala las dependencias:
 
